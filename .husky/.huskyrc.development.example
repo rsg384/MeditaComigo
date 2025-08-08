@@ -1,0 +1,23 @@
+# Development Husky configuration example
+# Copy this file to .huskyrc.development and customize for your development environment
+
+# Enable debug mode for development
+HUSKY_DEBUG=1
+
+# Enable all hooks in development
+HUSKY=1
+
+# Custom hook directory for development
+HUSKY_HOOKS_DIR=.husky
+
+# Custom git hooks directory for development
+HUSKY_GIT_HOOKS_DIR=.git/hooks
+
+# Skip specific hooks in development (if needed)
+# HUSKY_SKIP_HOOKS=pre-commit
+
+# Enable verbose mode in development
+HUSKY_VERBOSE=1
+
+# Enable development mode
+HUSKY_DEV=1 

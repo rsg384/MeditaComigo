@@ -1,0 +1,107 @@
+# Test Husky configuration
+# This file is used in test environments
+
+# Disable debug mode in test
+HUSKY_DEBUG=0
+
+# Enable all hooks in test
+HUSKY=1
+
+# Custom hook directory for test
+HUSKY_HOOKS_DIR=.husky
+
+# Custom git hooks directory for test
+HUSKY_GIT_HOOKS_DIR=.git/hooks
+
+# Skip specific hooks in test (if needed)
+# HUSKY_SKIP_HOOKS=pre-commit
+
+# Enable test mode
+HUSKY_TEST=1
+
+# Enable strict mode in test
+HUSKY_STRICT=1
+
+# Enable automated mode in test
+HUSKY_AUTOMATED=1
+
+# Enable monitoring mode in test
+HUSKY_MONITORING=1
+
+# Enable development mode in test
+HUSKY_DEV=1
+
+# Enable local mode in test
+HUSKY_LOCAL=1
+
+# Enable CI/CD mode in test
+HUSKY_CI=1
+
+# Enable staging mode in test
+HUSKY_STAGING=1
+
+# Enable production mode in test
+HUSKY_PRODUCTION=1
+
+# Enable verbose mode in test
+HUSKY_VERBOSE=1
+
+# Enable debug mode in test (if needed)
+# HUSKY_DEBUG=1
+
+# Disable hooks in test (if needed)
+# HUSKY=0
+
+# Disable strict mode in test (if needed)
+# HUSKY_STRICT=0
+
+# Disable automated mode in test (if needed)
+# HUSKY_AUTOMATED=0
+
+# Disable monitoring mode in test (if needed)
+# HUSKY_MONITORING=0
+
+# Disable production mode in test (if needed)
+# HUSKY_PRODUCTION=0
+
+# Disable staging mode in test (if needed)
+# HUSKY_STAGING=0
+
+# Disable development mode in test (if needed)
+# HUSKY_DEV=0
+
+# Disable local mode in test (if needed)
+# HUSKY_LOCAL=0
+
+# Disable CI/CD mode in test (if needed)
+# HUSKY_CI=0
+
+# Disable verbose mode in test (if needed)
+# HUSKY_VERBOSE=0
+
+# Disable debug mode in test (if needed)
+# HUSKY_DEBUG=0
+
+# Disable test mode in test (if needed)
+# HUSKY_TEST=0
+
+# Disable automated mode in test (if needed)
+# HUSKY_AUTOMATED=0
+
+# Disable monitoring mode in test (if needed)
+# HUSKY_MONITORING=0
+
+# Disable production mode in test (if needed)
+# HUSKY_PRODUCTION=0
+
+# Disable staging mode in test (if needed)
+# HUSKY_STAGING=0
+
+# Disable development mode in test (if needed)
+# HUSKY_DEV=0
+
+# Disable local mode in test (if needed)
+# HUSKY_LOCAL=0
+
+# Disable CI/CD mode in test (if needed)
+# HUSKY_CI=0 

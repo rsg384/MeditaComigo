@@ -1,0 +1,12 @@
+{
+  "name": "meditacomigo-husky",
+  "version": "1.0.0",
+  "description": "Git hooks for MeditaComigo project",
+  "scripts": {
+    "install": "./install.sh",
+    "uninstall": "./uninstall.sh"
+  },
+  "keywords": ["git", "hooks", "husky"],
+  "author": "MeditaComigo Team",
+  "license": "MIT"
+} 

@@ -1,0 +1,20 @@
+# Local Husky configuration example
+# Copy this file to .huskyrc.local and customize for your local environment
+
+# Enable debug mode for local development
+HUSKY_DEBUG=1
+
+# Custom hook directory for local development
+HUSKY_HOOKS_DIR=.husky
+
+# Skip specific hooks locally
+# HUSKY_SKIP_HOOKS=pre-commit,commit-msg
+
+# Custom git hooks directory for local development
+# HUSKY_GIT_HOOKS_DIR=.git/hooks
+
+# Enable local development mode
+HUSKY_LOCAL=1
+
+# Enable verbose mode for local development
+HUSKY_VERBOSE=1 

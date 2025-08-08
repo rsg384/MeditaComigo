@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@300;400;700&display=swap');
+
+:root {
+  --sage: #87A96B;
+  --sage-light: #A4C3A2;
+  --sage-dark: #6B8E5A;
+  --warm-beige: #F5F1E8;
+  --cream: #FFFEF7;
+  --soft-brown: #8B7355;
+  --deep-brown: #5D4E37;
+  --gold: #D4A574;
+  --soft-purple: #B8A9C9;
+  --gentle-blue: #A8C8D8;
+  --surface: rgba(255, 255, 255, 0.95);
+  --surface-dark: rgba(0, 0, 0, 0.05);
+  --shadow-soft: rgba(139, 115, 85, 0.1);
+  --gradient-primary: linear-gradient(135deg, #87A96B 0%, #A4C3A2 100%);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #f5f1e8 0%, #fffef7 100%);
+  min-height: 100vh;
+}
+
+body {
+  color: #5D4E37;
+  background: #FFFEF7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Componentes base */
+@layer components {
+  .card {
+    @apply bg-white/80 backdrop-blur-sm border border-white/20 shadow-lg shadow-black/5 rounded-2xl;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-sage-500 to-sage-400 text-white font-medium px-6 py-4 rounded-full shadow-lg shadow-sage-500/25 active:scale-95 transition-all duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-white/50 border border-sage-300 text-sage-700 font-medium px-6 py-4 rounded-full shadow-soft hover:bg-white/70 transition-all duration-200;
+  }
+  
+  .input {
+    @apply bg-white/50 border border-sage-300/20 rounded-xl px-4 py-4 focus:border-sage-500 focus:ring-2 focus:ring-sage-500/20 transition-all w-full;
+  }
+  
+  .glass {
+    @apply bg-white/80 backdrop-blur-sm border border-white/20;
+  }
+}
+
+/* Animações personalizadas */
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.3s ease-out;
+  }
+  
+  .animate-pulse-soft {
+    animation: pulseSoft 2s infinite;
+  }
+}
+
+/* Scrollbar personalizada */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #87A96B;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6B8E5A;
+}
+
+/* Seleção de texto */
+::selection {
+  background: #87A96B;
+  color: white;
+}
+
+/* Focus visível para acessibilidade */
+*:focus {
+  outline: 2px solid #87A96B;
+  outline-offset: 2px;
+}
+
+/* Loading states */
+.skeleton {
+  @apply animate-pulse bg-gray-200 rounded;
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .card {
+    @apply rounded-xl;
+  }
+  
+  .btn-primary,
+  .btn-secondary {
+    @apply px-4 py-3 text-sm;
+  }
+} 

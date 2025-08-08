@@ -1,0 +1,23 @@
+# CI/CD Husky configuration example
+# Copy this file to .huskyrc.ci and customize for your CI/CD environment
+
+# Disable debug mode in CI/CD
+HUSKY_DEBUG=0
+
+# Disable hooks in CI/CD (usually not needed)
+HUSKY=0
+
+# Custom hook directory for CI/CD
+HUSKY_HOOKS_DIR=.husky
+
+# Custom git hooks directory for CI/CD
+HUSKY_GIT_HOOKS_DIR=.git/hooks
+
+# Enable CI/CD mode
+HUSKY_CI=1
+
+# Enable strict mode in CI/CD
+HUSKY_STRICT=1
+
+# Enable automated mode in CI/CD
+HUSKY_AUTOMATED=1 

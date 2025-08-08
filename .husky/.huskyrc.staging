@@ -1,0 +1,107 @@
+# Staging Husky configuration
+# This file is used in staging environments
+
+# Disable debug mode in staging
+HUSKY_DEBUG=0
+
+# Enable all hooks in staging
+HUSKY=1
+
+# Custom hook directory for staging
+HUSKY_HOOKS_DIR=.husky
+
+# Custom git hooks directory for staging
+HUSKY_GIT_HOOKS_DIR=.git/hooks
+
+# Skip specific hooks in staging (if needed)
+# HUSKY_SKIP_HOOKS=pre-commit
+
+# Enable staging mode
+HUSKY_STAGING=1
+
+# Enable strict mode in staging
+HUSKY_STRICT=1
+
+# Enable monitoring mode in staging
+HUSKY_MONITORING=1
+
+# Enable automated mode in staging
+HUSKY_AUTOMATED=1
+
+# Enable production mode in staging
+HUSKY_PRODUCTION=1
+
+# Enable development mode in staging
+HUSKY_DEV=1
+
+# Enable local mode in staging
+HUSKY_LOCAL=1
+
+# Enable test mode in staging
+HUSKY_TEST=1
+
+# Enable CI/CD mode in staging
+HUSKY_CI=1
+
+# Enable verbose mode in staging
+HUSKY_VERBOSE=1
+
+# Enable debug mode in staging (if needed)
+# HUSKY_DEBUG=1
+
+# Disable hooks in staging (if needed)
+# HUSKY=0
+
+# Disable strict mode in staging (if needed)
+# HUSKY_STRICT=0
+
+# Disable automated mode in staging (if needed)
+# HUSKY_AUTOMATED=0
+
+# Disable monitoring mode in staging (if needed)
+# HUSKY_MONITORING=0
+
+# Disable production mode in staging (if needed)
+# HUSKY_PRODUCTION=0
+
+# Disable development mode in staging (if needed)
+# HUSKY_DEV=0
+
+# Disable local mode in staging (if needed)
+# HUSKY_LOCAL=0
+
+# Disable test mode in staging (if needed)
+# HUSKY_TEST=0
+
+# Disable CI/CD mode in staging (if needed)
+# HUSKY_CI=0
+
+# Disable verbose mode in staging (if needed)
+# HUSKY_VERBOSE=0
+
+# Disable debug mode in staging (if needed)
+# HUSKY_DEBUG=0
+
+# Disable staging mode in staging (if needed)
+# HUSKY_STAGING=0
+
+# Disable monitoring mode in staging (if needed)
+# HUSKY_MONITORING=0
+
+# Disable automated mode in staging (if needed)
+# HUSKY_AUTOMATED=0
+
+# Disable production mode in staging (if needed)
+# HUSKY_PRODUCTION=0
+
+# Disable development mode in staging (if needed)
+# HUSKY_DEV=0
+
+# Disable local mode in staging (if needed)
+# HUSKY_LOCAL=0
+
+# Disable test mode in staging (if needed)
+# HUSKY_TEST=0
+
+# Disable CI/CD mode in staging (if needed)
+# HUSKY_CI=0 

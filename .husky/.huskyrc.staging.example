@@ -1,0 +1,26 @@
+# Staging Husky configuration example
+# Copy this file to .huskyrc.staging and customize for your staging environment
+
+# Disable debug mode in staging
+HUSKY_DEBUG=0
+
+# Enable all hooks in staging
+HUSKY=1
+
+# Custom hook directory for staging
+HUSKY_HOOKS_DIR=.husky
+
+# Custom git hooks directory for staging
+HUSKY_GIT_HOOKS_DIR=.git/hooks
+
+# Skip specific hooks in staging (if needed)
+# HUSKY_SKIP_HOOKS=pre-commit
+
+# Enable staging mode
+HUSKY_STAGING=1
+
+# Enable strict mode in staging
+HUSKY_STRICT=1
+
+# Enable monitoring mode in staging
+HUSKY_MONITORING=1 

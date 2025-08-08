@@ -1,0 +1,23 @@
+# Test Husky configuration example
+# Copy this file to .huskyrc.test and customize for your test environment
+
+# Disable debug mode in test
+HUSKY_DEBUG=0
+
+# Enable all hooks in test
+HUSKY=1
+
+# Custom hook directory for test
+HUSKY_HOOKS_DIR=.husky
+
+# Custom git hooks directory for test
+HUSKY_GIT_HOOKS_DIR=.git/hooks
+
+# Skip specific hooks in test (if needed)
+# HUSKY_SKIP_HOOKS=pre-commit
+
+# Enable test mode
+HUSKY_TEST=1
+
+# Enable strict mode in test
+HUSKY_STRICT=1 

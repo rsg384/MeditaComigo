@@ -1,0 +1,22 @@
+# Husky configuration file
+
+# Enable debug mode
+# HUSKY_DEBUG=1
+
+# Skip hooks
+# HUSKY=0
+
+# Custom hook directory
+HUSKY_HOOKS_DIR=.husky
+
+# Custom git hooks directory
+HUSKY_GIT_HOOKS_DIR=.git/hooks
+
+# Skip specific hooks
+# HUSKY_SKIP_HOOKS=pre-commit,commit-msg
+
+# Enable strict mode
+# HUSKY_STRICT=1
+
+# Enable verbose mode
+# HUSKY_VERBOSE=1 

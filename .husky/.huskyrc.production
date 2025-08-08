@@ -1,0 +1,98 @@
+# Production Husky configuration
+# This file is used in production environments
+
+# Disable debug mode in production
+HUSKY_DEBUG=0
+
+# Enable all hooks in production
+HUSKY=1
+
+# Custom hook directory for production
+HUSKY_HOOKS_DIR=.husky
+
+# Custom git hooks directory for production
+HUSKY_GIT_HOOKS_DIR=.git/hooks
+
+# Skip specific hooks in production (if needed)
+# HUSKY_SKIP_HOOKS=pre-commit
+
+# Enable strict mode in production
+HUSKY_STRICT=1
+
+# Enable production mode
+HUSKY_PRODUCTION=1
+
+# Enable monitoring mode in production
+HUSKY_MONITORING=1
+
+# Enable automated mode in production
+HUSKY_AUTOMATED=1
+
+# Enable staging mode in production
+HUSKY_STAGING=1
+
+# Enable development mode in production
+HUSKY_DEV=1
+
+# Enable local mode in production
+HUSKY_LOCAL=1
+
+# Enable test mode in production
+HUSKY_TEST=1
+
+# Enable CI/CD mode in production
+HUSKY_CI=1
+
+# Enable verbose mode in production
+HUSKY_VERBOSE=1
+
+# Enable debug mode in production (if needed)
+# HUSKY_DEBUG=1
+
+# Disable hooks in production (if needed)
+# HUSKY=0
+
+# Disable strict mode in production (if needed)
+# HUSKY_STRICT=0
+
+# Disable automated mode in production (if needed)
+# HUSKY_AUTOMATED=0
+
+# Disable monitoring mode in production (if needed)
+# HUSKY_MONITORING=0
+
+# Disable staging mode in production (if needed)
+# HUSKY_STAGING=0
+
+# Disable development mode in production (if needed)
+# HUSKY_DEV=0
+
+# Disable local mode in production (if needed)
+# HUSKY_LOCAL=0
+
+# Disable test mode in production (if needed)
+# HUSKY_TEST=0
+
+# Disable CI/CD mode in production (if needed)
+# HUSKY_CI=0
+
+# Disable verbose mode in production (if needed)
+# HUSKY_VERBOSE=0
+
+# Disable debug mode in production (if needed)
+# HUSKY_DEBUG=0
+
+# Disable production mode in production (if needed)
+# HUSKY_PRODUCTION=0
+
+# Disable automated mode in production (if needed)
+# HUSKY_AUTOMATED=0
+
+# Disable monitoring mode in production (if needed)
+# HUSKY_MONITORING=0
+
+# Disable staging mode in production (if needed)
+# HUSKY_STAGING=0
+
+# Disable development mode in production (if needed)
+# HUSKY_DEV=0 

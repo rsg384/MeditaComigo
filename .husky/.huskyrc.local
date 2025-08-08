@@ -1,0 +1,101 @@
+# Local Husky configuration
+# This file is not committed to git
+
+# Enable debug mode for local development
+HUSKY_DEBUG=1
+
+# Custom hook directory for local development
+HUSKY_HOOKS_DIR=.husky
+
+# Skip specific hooks locally
+# HUSKY_SKIP_HOOKS=pre-commit,commit-msg
+
+# Custom git hooks directory for local development
+HUSKY_GIT_HOOKS_DIR=.git/hooks
+
+# Enable local development mode
+HUSKY_LOCAL=1
+
+# Enable verbose mode for local development
+HUSKY_VERBOSE=1
+
+# Enable monitoring mode for local development
+HUSKY_MONITORING=1
+
+# Enable automated mode for local development
+HUSKY_AUTOMATED=1
+
+# Enable test mode for local development
+HUSKY_TEST=1
+
+# Enable CI/CD mode for local development
+HUSKY_CI=1
+
+# Enable staging mode for local development
+HUSKY_STAGING=1
+
+# Enable production mode for local development
+HUSKY_PRODUCTION=1
+
+# Enable strict mode for local development
+HUSKY_STRICT=1
+
+# Enable development mode for local development
+HUSKY_DEV=1
+
+# Enable debug mode for local development (if needed)
+# HUSKY_DEBUG=1
+
+# Disable hooks for local development (if needed)
+# HUSKY=0
+
+# Disable strict mode for local development (if needed)
+# HUSKY_STRICT=0
+
+# Disable automated mode for local development (if needed)
+# HUSKY_AUTOMATED=0
+
+# Disable monitoring mode for local development (if needed)
+# HUSKY_MONITORING=0
+
+# Disable production mode for local development (if needed)
+# HUSKY_PRODUCTION=0
+
+# Disable staging mode for local development (if needed)
+# HUSKY_STAGING=0
+
+# Disable test mode for local development (if needed)
+# HUSKY_TEST=0
+
+# Disable CI/CD mode for local development (if needed)
+# HUSKY_CI=0
+
+# Disable development mode for local development (if needed)
+# HUSKY_DEV=0
+
+# Disable verbose mode for local development (if needed)
+# HUSKY_VERBOSE=0
+
+# Disable debug mode for local development (if needed)
+# HUSKY_DEBUG=0
+
+# Disable local mode for local development (if needed)
+# HUSKY_LOCAL=0
+
+# Disable monitoring mode for local development (if needed)
+# HUSKY_MONITORING=0
+
+# Disable automated mode for local development (if needed)
+# HUSKY_AUTOMATED=0
+
+# Disable production mode for local development (if needed)
+# HUSKY_PRODUCTION=0
+
+# Disable staging mode for local development (if needed)
+# HUSKY_STAGING=0
+
+# Disable test mode for local development (if needed)
+# HUSKY_TEST=0
+
+# Disable CI/CD mode for local development (if needed)
+# HUSKY_CI=0 

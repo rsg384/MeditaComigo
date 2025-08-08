@@ -1,0 +1,26 @@
+# Production Husky configuration example
+# Copy this file to .huskyrc.production and customize for your production environment
+
+# Disable debug mode in production
+HUSKY_DEBUG=0
+
+# Enable all hooks in production
+HUSKY=1
+
+# Custom hook directory for production
+HUSKY_HOOKS_DIR=.husky
+
+# Custom git hooks directory for production
+HUSKY_GIT_HOOKS_DIR=.git/hooks
+
+# Skip specific hooks in production (if needed)
+# HUSKY_SKIP_HOOKS=pre-commit
+
+# Enable strict mode in production
+HUSKY_STRICT=1
+
+# Enable production mode
+HUSKY_PRODUCTION=1
+
+# Enable monitoring mode in production
+HUSKY_MONITORING=1 

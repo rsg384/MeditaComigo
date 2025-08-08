@@ -1,0 +1,92 @@
+# Development Husky configuration
+# This file is used in development environments
+
+# Enable debug mode for development
+HUSKY_DEBUG=1
+
+# Enable all hooks in development
+HUSKY=1
+
+# Custom hook directory for development
+HUSKY_HOOKS_DIR=.husky
+
+# Custom git hooks directory for development
+HUSKY_GIT_HOOKS_DIR=.git/hooks
+
+# Skip specific hooks in development (if needed)
+# HUSKY_SKIP_HOOKS=pre-commit
+
+# Enable verbose mode in development
+HUSKY_VERBOSE=1
+
+# Enable development mode
+HUSKY_DEV=1
+
+# Enable local development mode
+HUSKY_LOCAL=1
+
+# Enable monitoring mode in development
+HUSKY_MONITORING=1
+
+# Enable automated mode in development
+HUSKY_AUTOMATED=1
+
+# Enable test mode in development
+HUSKY_TEST=1
+
+# Enable CI/CD mode in development
+HUSKY_CI=1
+
+# Enable staging mode in development
+HUSKY_STAGING=1
+
+# Enable production mode in development
+HUSKY_PRODUCTION=1
+
+# Enable strict mode in development
+HUSKY_STRICT=1
+
+# Enable debug mode in development (if needed)
+# HUSKY_DEBUG=1
+
+# Disable hooks in development (if needed)
+# HUSKY=0
+
+# Disable strict mode in development (if needed)
+# HUSKY_STRICT=0
+
+# Disable automated mode in development (if needed)
+# HUSKY_AUTOMATED=0
+
+# Disable monitoring mode in development (if needed)
+# HUSKY_MONITORING=0
+
+# Disable production mode in development (if needed)
+# HUSKY_PRODUCTION=0
+
+# Disable staging mode in development (if needed)
+# HUSKY_STAGING=0
+
+# Disable local mode in development (if needed)
+# HUSKY_LOCAL=0
+
+# Disable test mode in development (if needed)
+# HUSKY_TEST=0
+
+# Disable CI/CD mode in development (if needed)
+# HUSKY_CI=0
+
+# Disable verbose mode in development (if needed)
+# HUSKY_VERBOSE=0
+
+# Disable debug mode in development (if needed)
+# HUSKY_DEBUG=0
+
+# Disable development mode in development (if needed)
+# HUSKY_DEV=0
+
+# Disable automated mode in development (if needed)
+# HUSKY_AUTOMATED=0
+
+# Disable monitoring mode in development (if needed)
+# HUSKY_MONITORING=0 
